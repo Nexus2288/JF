@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JAIPUR FITNESS – Our Gym</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="weights" viewBox="0 0 24 24"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></symbol>
+<symbol id="cardio" viewBox="0 0 24 24"><path d="M2 12h5l2-6 4 12 2-6h7"/></symbol>
+<symbol id="plate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></symbol>
+<symbol id="coach" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7"/></symbol>
+<symbol id="snow" viewBox="0 0 24 24"><path d="M12 2v20M3.300 7l17.400 10M3.300 17 20.700 7M9 3.500l3 2.500 3-2.500M9 20.500l3-2.500 3 2.500"/></symbol>
+<symbol id="shower" viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0zM12 5V3M8 17v2M12 17v3M16 17v2"/></symbol>
+<symbol id="locker" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M12 3v18M9 11v2M15 11v2"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 5-14 14-14 0 9-5 14-14 14zM5 19l8-8"/></symbol>
+<symbol id="ck" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+</defs></svg>
+<div class="frame"></div>
+
+<div class="wrap">
+  <header class="top">
+    <button class="back" id="backBtn" aria-label="Go back"><svg class="i"><use href="#back"/></svg>BACK</button>
+    <img class="logo" src="logo.png" onerror="this.onerror=null;this.src='images/logo-placeholder.svg'" alt="Logo">
+    <h1>JAIPUR FITNESS</h1>
+  </header>
+
+  <section class="owner rv">
+    <img src="owner.png" onerror="this.onerror=null;this.src='images/placeholder.svg'" alt="Owner">
+    <div><small>Founder &amp; Head Coach</small><h3>Rahul Sharma</h3><p>“Fitness is not a destination, it is a way of life. Our mission is to build a stronger community, one member at a time.”</p></div>
+  </section>
+
+  <section class="sec">
+    <div class="sh rv"><small>01</small><h2>Facilities</h2></div>
+    <div class="fac">
+      <div class="tile rv"><svg class="i"><use href="#cardio"/></svg><span>Cardio Zone</span></div>
+      <div class="tile rv"><svg class="i"><use href="#weights"/></svg><span>Free Weights</span></div>
+      <div class="tile rv"><svg class="i"><use href="#plate"/></svg><span>Strength Machines</span></div>
+      <div class="tile rv"><svg class="i"><use href="#coach"/></svg><span>Certified Trainers</span></div>
+      <div class="tile rv"><svg class="i"><use href="#snow"/></svg><span>Air-Conditioned</span></div>
+      <div class="tile rv"><svg class="i"><use href="#shower"/></svg><span>Shower Rooms</span></div>
+      <div class="tile rv"><svg class="i"><use href="#locker"/></svg><span>Private Lockers</span></div>
+      <div class="tile rv"><svg class="i"><use href="#leaf"/></svg><span>Diet Guidance</span></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sh rv"><small>02</small><h2>Membership Plans</h2></div>
+    <div class="plans">
+      <div class="plan rv"><h4>Monthly</h4><div class="pr">₹1,200</div><ul><li><svg class="i"><use href="#ck"/></svg>Full gym access</li><li><svg class="i"><use href="#ck"/></svg>Locker facility</li></ul></div>
+      <div class="plan hot rv"><h4>6 Months</h4><div class="pr">₹5,500</div><ul><li><svg class="i"><use href="#ck"/></svg>Full gym access</li><li><svg class="i"><use href="#ck"/></svg>Group classes included</li><li><svg class="i"><use href="#ck"/></svg>Diet consultation</li></ul></div>
+      <div class="plan rv"><h4>Yearly</h4><div class="pr">₹9,000</div><ul><li><svg class="i"><use href="#ck"/></svg>Everything included</li><li><svg class="i"><use href="#ck"/></svg>Personal training session</li></ul></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sh rv"><small>03</small><h2>Group Classes</h2></div>
+    <div class="cls">
+      <div class="c rv"><b>Yoga</b><span>Mon – Sat · 6:00 AM</span></div>
+      <div class="c rv"><b>Zumba</b><span>Mon · Wed · Fri · 7:00 AM</span></div>
+      <div class="c rv"><b>Aerobics</b><span>Tue · Thu · 6:30 AM</span></div>
+      <div class="c rv"><b>HIIT</b><span>Mon – Fri · 6:00 PM</span></div>
+      <div class="c rv"><b>CrossFit</b><span>Tue · Thu · Sat · 7:00 PM</span></div>
+      <div class="c rv"><b>Meditation</b><span>Sunday · 7:00 AM</span></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sh rv"><small>04</small><h2>Inside the Gym</h2></div>
+    <div class="imgs rv">
+      <figure><img src="cardio.jpg" onerror="this.onerror=null;this.src='images/placeholder.svg'" alt="Cardio Area"><figcaption>Cardio Area</figcaption></figure>
+      <figure><img src="training.png" onerror="this.onerror=null;this.src='images/placeholder.svg'" alt="Main Training Area"><figcaption>Main Training Area</figcaption></figure>
+    </div>
+  </section>
+  <p class="foot">Jaipur Fitness · Train Hard</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
